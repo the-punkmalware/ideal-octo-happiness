@@ -1,10 +1,25 @@
-import {StrictMode} from 'react';
-import {createRoot} from 'react-dom/client';
-import App from './App.tsx';
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
 import './index.css';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
+const mountApp = () => {
+const el = document.getElementById('root');
+if (el) {
+ReactDOM.createRoot(el).render(
+<React.StrictMode>
+
+</React.StrictMode>
 );
+} else {
+console.error("Critical Error: Root element not found.");
+}
+};
+
+// Ensure the DOM is fully loaded before mounting
+if (document.readyState === 'loading') {
+document.addEventListener('DOMContentLoaded', mountApp);
+} else {
+mountApp();
+}
+
