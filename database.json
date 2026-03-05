@@ -1,0 +1,167 @@
+{
+  "announcement": "SYSTEM_ONLINE: Official IT Partner for UN-Verified MUNs 2026. Deployment successful.",
+  "projects": [
+    {
+      "id": "1",
+      "title": "SVEA MUN 2.0",
+      "description": "Full-scale IT infrastructure and delegate management system.",
+      "status": "Active"
+    }
+  ],
+  "services": [
+    {
+      "id": "s1",
+      "category": "Event Protocols",
+      "name": "Tier 01 // Baseline",
+      "price": "₹2,499",
+      "type": "One-time",
+      "features": [
+        "3x Flagship Trailers",
+        "1x Event Teaser",
+        "SOP Brand Audit",
+        "20x Posters"
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "Event Protocols",
+      "name": "Tier 02 // Kinetic Suite",
+      "price": "₹4,499",
+      "type": "One-time",
+      "features": [
+        "2x Flagship Trailer",
+        "3x Event Teaser",
+        "5x Recruitment Reels",
+        "SOP Brand Audit",
+        "20x Posters"
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "Event Protocols",
+      "name": "Tier 03 // Prestige Protocol",
+      "price": "₹7,499",
+      "type": "One-time",
+      "features": [
+        "Full Event Coverage",
+        "2x Flagship Trailer",
+        "5x Event Teaser",
+        "7x Recruitment Reels",
+        "SOP Brand Audit",
+        "40x Posters",
+        "1x Aftermovie"
+      ]
+    },
+    {
+      "id": "s4",
+      "category": "Specialized Protocols",
+      "name": "OMNI_SYNC",
+      "price": "ON REQUEST",
+      "type": "One-time",
+      "features": [
+        "Full Identity Forge",
+        "3 Days 4K Filming",
+        "IT/Ops Engine"
+      ]
+    },
+    {
+      "id": "s5",
+      "category": "Specialized Protocols",
+      "name": "VIRTUAL_SYNC",
+      "price": "SUBJECT TO DISCUSSION",
+      "type": "One-time",
+      "features": [
+        "3x Algorithm Reels",
+        "Secretariat Overlays",
+        "Automated Certificate Engine"
+      ]
+    },
+    {
+      "id": "s6",
+      "category": "Business Growth Division",
+      "name": "Monthly Subscription",
+      "price": "₹14,999",
+      "type": "Monthly",
+      "features": [
+        "Dedicated Content Engine",
+        "Weekly Strategy Sync",
+        "Ad Campaign Management",
+        "Social Media Dominance"
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "id": "c1",
+      "name": "Static Asset",
+      "price": "₹99"
+    },
+    {
+      "id": "c2",
+      "name": "Motion Asset",
+      "price": "₹299"
+    },
+    {
+      "id": "c3",
+      "name": "Kinetic Asset",
+      "price": "₹499"
+    },
+    {
+      "id": "c4",
+      "name": "Aftermovie",
+      "price": "₹999"
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "p1",
+      "title": "Global Summit 2025",
+      "type": "Video",
+      "link": "https://example.com/video1",
+      "image": "https://picsum.photos/seed/summit/800/600"
+    },
+    {
+      "id": "p2",
+      "title": "Identity Forge: Brand X",
+      "type": "Site",
+      "link": "https://example.com/site1",
+      "image": "https://picsum.photos/seed/brand/800/600"
+    }
+  ],
+  "leads": [],
+  "users": [],
+  "inbound_signals": [],
+  "orders": [],
+  "announcements": [
+    {
+      "id": "1",
+      "message": "SYSTEM_UPGRADE: AI Strategy Agent is now live. Consult the advisor for mission-critical suggestions.",
+      "priority": "High",
+      "timestamp": "2026-03-05T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "message": "ALLIANCE_PROTOCOL: New partnership opportunities available for Q2 2026. Check the Alliance tab for details.",
+      "priority": "Medium",
+      "timestamp": "2026-03-05T11:00:00.000Z"
+    }
+  ],
+  "promoCodes": [
+    {
+      "id": "1",
+      "code": "SMM_LAUNCH",
+      "value": 10,
+      "type": "percent",
+      "uses": 0,
+      "active": true
+    },
+    {
+      "id": "2",
+      "code": "DIRECTOR_VIP",
+      "value": 500,
+      "type": "fixed",
+      "uses": 0,
+      "active": true
+    }
+  ]
+}
